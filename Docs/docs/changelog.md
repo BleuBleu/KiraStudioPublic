@@ -2,6 +2,28 @@
 
 Version history / release notes for each release. 
 
+## Version 1.1.3
+
+Fixes:
+
+* Fixed crash when exporting songs that use BPM tracks
+* Fixed crash exporting MIDI when a channel has no instrument
+* Fixed crash when reopening the current project from recent list (will still fail to save)
+* Fixed crash editing custom curves
+* Fixed crash import songs from other projects
+* Fixed various issues with file accesses on all platforms
+* Fixed issue when exporting MIDI files and using truncated instanced patterns
+* Fixed generic FM not producing any sound when previewing
+* Fixed generic FM waveform displaying a slider instead of a curve
+* Fixed MIDI import of system exclusive messages (again)
+* Fixed sample editor displaying wrong waveform in some rare situations
+* Fixed OPL3 not producing sound with default panning
+
+Changes:
+
+* Changed how the embedded soundfont correct loop points to account for of OGG compression
+* Added a warning about possible unpleasant sound when using high Q values on delay effet
+
 ## Version 1.1.2
 
 Fixes:
