@@ -22,7 +22,7 @@ Fixes:
 Changes:
 
 * Changed how the embedded soundfont correct loop points to account for of OGG compression
-* Added a warning about possible unpleasant sound when using high Q values on delay effet
+* Added a warning about possible unpleasant sound when using high Q values on delay effect
 
 ## Version 1.1.2
 
